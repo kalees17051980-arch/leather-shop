@@ -1,0 +1,51 @@
+.simple-card {
+  max-width: 12em;
+  background: #fff;
+  padding: 1em;
+  box-shadow: 0 5px 5px #e1e1e1;
+  font-family: Arial, sans-serif;
+}
+
+.simple-card img {
+  max-width: 100%;
+}
+
+.simple-card h4 {
+  font-size: 1.3em;
+  margin: 0.5em 0;
+  font-weight: bold;
+}
+
+.simple-card div {
+  font-size: 1.2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.simple-card button {
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+
+.simple-card:hover {
+  background: lightslategray;
+  color: #fff;
+}
+
+.simple-card:hover button {
+  background: #fff;
+  color: #000;
+}
+
+
+@media screen and (max-width: 576px) {
+  .simple-card {
+    font-size: 0.9em;
+  }
+}
